@@ -1,0 +1,576 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		3ACEEF622E603E2000CA9AAD /* Data in Frameworks */ = {isa = PBXBuildFile; productRef = 3ACEEF612E603E2000CA9AAD /* Data */; };
+		3ACEEFAD2E60509B00CA9AAD /* Domain in Frameworks */ = {isa = PBXBuildFile; productRef = 3ACEEFAC2E60509B00CA9AAD /* Domain */; };
+		3ACEEFAF2E60509D00CA9AAD /* League in Frameworks */ = {isa = PBXBuildFile; productRef = 3ACEEFAE2E60509D00CA9AAD /* League */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		3ACEEF152E603B1900CA9AAD /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 3ACEEEFC2E603B1800CA9AAD /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 3ACEEF032E603B1800CA9AAD;
+			remoteInfo = ParisSportif;
+		};
+		3ACEEF1F2E603B1900CA9AAD /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 3ACEEEFC2E603B1800CA9AAD /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 3ACEEF032E603B1800CA9AAD;
+			remoteInfo = ParisSportif;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		3ACEEF042E603B1800CA9AAD /* ParisSportif.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ParisSportif.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		3ACEEF142E603B1900CA9AAD /* ParisSportifTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ParisSportifTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		3ACEEF1E2E603B1900CA9AAD /* ParisSportifUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ParisSportifUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		3ACEEF062E603B1800CA9AAD /* ParisSportif */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = ParisSportif;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		3ACEEF012E603B1800CA9AAD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3ACEEFAF2E60509D00CA9AAD /* League in Frameworks */,
+				3ACEEFAD2E60509B00CA9AAD /* Domain in Frameworks */,
+				3ACEEF622E603E2000CA9AAD /* Data in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3ACEEF112E603B1900CA9AAD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3ACEEF1B2E603B1900CA9AAD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		3ACEEEFB2E603B1800CA9AAD = {
+			isa = PBXGroup;
+			children = (
+				3ACEEF062E603B1800CA9AAD /* ParisSportif */,
+				3ACEEF602E603E2000CA9AAD /* Frameworks */,
+				3ACEEF052E603B1800CA9AAD /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		3ACEEF052E603B1800CA9AAD /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				3ACEEF042E603B1800CA9AAD /* ParisSportif.app */,
+				3ACEEF142E603B1900CA9AAD /* ParisSportifTests.xctest */,
+				3ACEEF1E2E603B1900CA9AAD /* ParisSportifUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		3ACEEF602E603E2000CA9AAD /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		3ACEEF032E603B1800CA9AAD /* ParisSportif */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3ACEEF282E603B1900CA9AAD /* Build configuration list for PBXNativeTarget "ParisSportif" */;
+			buildPhases = (
+				3ACEEF002E603B1800CA9AAD /* Sources */,
+				3ACEEF012E603B1800CA9AAD /* Frameworks */,
+				3ACEEF022E603B1800CA9AAD /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				3ACEEF062E603B1800CA9AAD /* ParisSportif */,
+			);
+			name = ParisSportif;
+			packageProductDependencies = (
+				3ACEEF612E603E2000CA9AAD /* Data */,
+				3ACEEFAC2E60509B00CA9AAD /* Domain */,
+				3ACEEFAE2E60509D00CA9AAD /* League */,
+			);
+			productName = ParisSportif;
+			productReference = 3ACEEF042E603B1800CA9AAD /* ParisSportif.app */;
+			productType = "com.apple.product-type.application";
+		};
+		3ACEEF132E603B1900CA9AAD /* ParisSportifTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3ACEEF2B2E603B1900CA9AAD /* Build configuration list for PBXNativeTarget "ParisSportifTests" */;
+			buildPhases = (
+				3ACEEF102E603B1900CA9AAD /* Sources */,
+				3ACEEF112E603B1900CA9AAD /* Frameworks */,
+				3ACEEF122E603B1900CA9AAD /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				3ACEEF162E603B1900CA9AAD /* PBXTargetDependency */,
+			);
+			name = ParisSportifTests;
+			packageProductDependencies = (
+			);
+			productName = ParisSportifTests;
+			productReference = 3ACEEF142E603B1900CA9AAD /* ParisSportifTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		3ACEEF1D2E603B1900CA9AAD /* ParisSportifUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3ACEEF2E2E603B1900CA9AAD /* Build configuration list for PBXNativeTarget "ParisSportifUITests" */;
+			buildPhases = (
+				3ACEEF1A2E603B1900CA9AAD /* Sources */,
+				3ACEEF1B2E603B1900CA9AAD /* Frameworks */,
+				3ACEEF1C2E603B1900CA9AAD /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				3ACEEF202E603B1900CA9AAD /* PBXTargetDependency */,
+			);
+			name = ParisSportifUITests;
+			packageProductDependencies = (
+			);
+			productName = ParisSportifUITests;
+			productReference = 3ACEEF1E2E603B1900CA9AAD /* ParisSportifUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		3ACEEEFC2E603B1800CA9AAD /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1620;
+				LastUpgradeCheck = 1620;
+				TargetAttributes = {
+					3ACEEF032E603B1800CA9AAD = {
+						CreatedOnToolsVersion = 16.2;
+					};
+					3ACEEF132E603B1900CA9AAD = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = 3ACEEF032E603B1800CA9AAD;
+					};
+					3ACEEF1D2E603B1900CA9AAD = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = 3ACEEF032E603B1800CA9AAD;
+					};
+				};
+			};
+			buildConfigurationList = 3ACEEEFF2E603B1800CA9AAD /* Build configuration list for PBXProject "ParisSportif" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 3ACEEEFB2E603B1800CA9AAD;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 3ACEEF052E603B1800CA9AAD /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				3ACEEF032E603B1800CA9AAD /* ParisSportif */,
+				3ACEEF132E603B1900CA9AAD /* ParisSportifTests */,
+				3ACEEF1D2E603B1900CA9AAD /* ParisSportifUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		3ACEEF022E603B1800CA9AAD /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3ACEEF122E603B1900CA9AAD /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3ACEEF1C2E603B1900CA9AAD /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		3ACEEF002E603B1800CA9AAD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3ACEEF102E603B1900CA9AAD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3ACEEF1A2E603B1900CA9AAD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		3ACEEF162E603B1900CA9AAD /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 3ACEEF032E603B1800CA9AAD /* ParisSportif */;
+			targetProxy = 3ACEEF152E603B1900CA9AAD /* PBXContainerItemProxy */;
+		};
+		3ACEEF202E603B1900CA9AAD /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 3ACEEF032E603B1800CA9AAD /* ParisSportif */;
+			targetProxy = 3ACEEF1F2E603B1900CA9AAD /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		3ACEEF262E603B1900CA9AAD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		3ACEEF272E603B1900CA9AAD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		3ACEEF292E603B1900CA9AAD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"ParisSportif/Preview Content\"";
+				DEVELOPMENT_TEAM = DV8NB23GA2;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.julienpretet.ParisSportif;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		3ACEEF2A2E603B1900CA9AAD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"ParisSportif/Preview Content\"";
+				DEVELOPMENT_TEAM = DV8NB23GA2;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.julienpretet.ParisSportif;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		3ACEEF2C2E603B1900CA9AAD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.julienpretet.ParisSportifTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ParisSportif.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/ParisSportif";
+			};
+			name = Debug;
+		};
+		3ACEEF2D2E603B1900CA9AAD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.julienpretet.ParisSportifTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ParisSportif.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/ParisSportif";
+			};
+			name = Release;
+		};
+		3ACEEF2F2E603B1900CA9AAD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.julienpretet.ParisSportifUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = ParisSportif;
+			};
+			name = Debug;
+		};
+		3ACEEF302E603B1900CA9AAD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.julienpretet.ParisSportifUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = ParisSportif;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3ACEEEFF2E603B1800CA9AAD /* Build configuration list for PBXProject "ParisSportif" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3ACEEF262E603B1900CA9AAD /* Debug */,
+				3ACEEF272E603B1900CA9AAD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		3ACEEF282E603B1900CA9AAD /* Build configuration list for PBXNativeTarget "ParisSportif" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3ACEEF292E603B1900CA9AAD /* Debug */,
+				3ACEEF2A2E603B1900CA9AAD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		3ACEEF2B2E603B1900CA9AAD /* Build configuration list for PBXNativeTarget "ParisSportifTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3ACEEF2C2E603B1900CA9AAD /* Debug */,
+				3ACEEF2D2E603B1900CA9AAD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		3ACEEF2E2E603B1900CA9AAD /* Build configuration list for PBXNativeTarget "ParisSportifUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3ACEEF2F2E603B1900CA9AAD /* Debug */,
+				3ACEEF302E603B1900CA9AAD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		3ACEEF612E603E2000CA9AAD /* Data */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = Data;
+		};
+		3ACEEFAC2E60509B00CA9AAD /* Domain */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = Domain;
+		};
+		3ACEEFAE2E60509D00CA9AAD /* League */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = League;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 3ACEEEFC2E603B1800CA9AAD /* Project object */;
+}
