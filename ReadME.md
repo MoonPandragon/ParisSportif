@@ -51,6 +51,10 @@ View -> ViewModel -> UseCase -> Repository -> Service (HttpClient)
 
 ---
 
+## Tests
+
+- La clé d'API ne fonctionne pas 😭. J'ai utilisé la clé publique trouvé dans la doc
+
 ## Conclusion
 
 Au plaisir d’échanger et de discuter plus en détail de l’architecture et des choix techniques !
