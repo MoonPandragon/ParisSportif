@@ -6,6 +6,7 @@
 //
 
 import Data
+import Foundation
 
 public enum Mappers {
     public static func map(leagueDTO: LeaguesResponseDTO) -> [LeagueEntity] {
@@ -13,6 +14,11 @@ public enum Mappers {
     }
 
     public static func map(teamDTO: TeamsResponseDTO) -> [TeamEntity] {
-        teamDTO.teams.map { TeamEntity(id: $0.id, name: $0.name, logo: $0.logo) }
+        teamDTO.teams
+            .map { TeamEntity(id: $0.id, name: $0.name, logo: URL(string: $0.logo ?? "")) }
+            .sorted { $0.name > $1.name }
+            .enumerated()
+            .filter { $0.offset % 2 == 0 }
+            .map { $0.element }
     }
 }

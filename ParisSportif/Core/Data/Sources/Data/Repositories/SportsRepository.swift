@@ -11,7 +11,7 @@ import Foundation
 public protocol SportsRepository {
 
     func fetchAllLeagues() async throws -> LeaguesResponseDTO
-    func fetchTeamInLeague(team: String) async throws -> TeamsResponseDTO
+    func fetchTeamInLeague(league: String) async throws -> TeamsResponseDTO
 }
 
 final class SportsRepositoryImplementation: SportsRepository {
@@ -27,7 +27,7 @@ final class SportsRepositoryImplementation: SportsRepository {
         try await httpClient.fetch(.league)
     }
 
-    func fetchTeamInLeague(team: String) async throws -> TeamsResponseDTO {
-        try await httpClient.fetch(.teams(league: team))
+    func fetchTeamInLeague(league: String) async throws -> TeamsResponseDTO {
+        try await httpClient.fetch(.teams(league: league))
     }
 }

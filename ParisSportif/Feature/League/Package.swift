@@ -13,12 +13,14 @@ let products: [Product] = [
 
 let dependencies: [Package.Dependency] = [
     .package(url: "https://github.com/hmlongco/Factory", from: "2.3.2"),
-    .package(path: "../../Core/Domain")
+    .package(path: "../../Core/Domain"),
+    .package(path: "../../Core/UIComponent")
 ]
 
 let targetDependencies: [Target.Dependency] = [
     .product(name: "Factory", package: "Factory"),
-    "Domain"
+    "Domain",
+    "UIComponent"
 ]
 
 let targetTestDependencies: [Target.Dependency] = [
