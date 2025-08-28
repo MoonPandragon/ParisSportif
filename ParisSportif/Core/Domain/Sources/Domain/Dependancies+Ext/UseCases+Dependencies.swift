@@ -13,4 +13,9 @@ public extension Container {
         self { GetLeagueUseCaseImplementation() }
             .shared
     }
+
+    var getTeamUseCase: Factory<GetTeamUseCase> {
+        self { GetTeamUseCaseImplementation() }
+            .shared
+    }
 }

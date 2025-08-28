@@ -9,8 +9,8 @@ import Factory
 
 public extension Container {
 
-    var leagueRepository: Factory<LeagueRepository> {
-        self { LeagueRepositoryImplementation() }
+    var sportsRepository: Factory<SportsRepository> {
+        self { SportsRepositoryImplementation() }
             .shared
     }
 }

@@ -18,22 +18,17 @@ public struct LeagueView: View {
                 VStack(alignment: .leading) {
                     Text(league.name)
                         .font(.headline)
-                    Text(league.sport)
-                        .font(.subheadline)
-                        .foregroundColor(.secondary)
                 }
             }
             .task {
                 await viewModel.fetchLeagues()
             }
-            .searchable(text: $viewModel.searchText, placement: .navigationBarDrawer(displayMode: .always)) {
+            .searchable(text: $viewModel.searchText, placement: .navigationBarDrawer(displayMode: .always), prompt: viewModel.searchFieldPlaceholder) {
                 ForEach(viewModel.allLeagues.filter {
                     viewModel.searchText.isEmpty ? false :
                     $0.name.localizedCaseInsensitiveContains(viewModel.searchText)
                 }) { suggestion in
                     Text(suggestion.name)
-                        .lineLimit(nil)
-                        .fixedSize(horizontal: false, vertical: true)
                         .searchCompletion(suggestion.name)
                 }
             }

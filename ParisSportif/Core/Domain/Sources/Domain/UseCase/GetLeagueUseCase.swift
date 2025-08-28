@@ -9,24 +9,24 @@ import Data
 import Factory
 
 public protocol GetLeagueUseCase {
-    func execute() async -> Bool
+    func execute() async throws -> [LeagueEntity]
 }
 
 public extension GetLeagueUseCase {
-    func callAsFunction() async -> Bool {
-        await execute()
+    func callAsFunction() async throws -> [LeagueEntity] {
+        try await execute()
     }
 }
 
 final class GetLeagueUseCaseImplementation: GetLeagueUseCase {
 
     // MARK: - Dependencies
-    @Injected(\.leagueRepository) private var leagueRepository
+    @Injected(\.sportsRepository) private var leagueRepository
 
     // MARK: - Method
     @MainActor
-    public func execute() async -> Bool {
-        let response = leagueRepository.fetchAllLeagues()
+    public func execute() async throws -> [LeagueEntity] {
+        let response = try await leagueRepository.fetchAllLeagues()
         return Mappers.map(leagueDTO: response)
     }
 }
